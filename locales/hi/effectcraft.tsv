@@ -200,7 +200,7 @@
 	Bass & Treble	बास और ट्रेबल
 	Beam	बीम
 	Best	सर्वश्रेष्ठ
-	Bevel	बेवल
+	Bevel	बेवेल
 	Bevel Alpha	बेवेल अल्फ़ा
 	Bevel and Emboss	बेवेल और एम्बॉस
 	Bevel Edges	बेवेल किनारे
@@ -231,7 +231,7 @@
 	Bounce In Words	शब्द बाउंस इन
 	Boundary	सीमा
 	Bracket Matching	कोष्ठक मिलान
-	Brightness	Brightness
+	Brightness	ब्राइटनेस
 	Brightness & Contrast	चमक और कंट्रास्ट
 	Bring Layer Forward	लेयर आगे लाएँ
 	Bring Layer to Front	लेयर सबसे आगे लाएँ
@@ -979,7 +979,7 @@
 	Log:	लॉग:
 	Look at All Layers	सभी लेयर देखें
 	Look at Selected Layers	चयनित लेयर देखें
-	Loop	Loop
+	Loop	लूप
 	Loop (times)	लूप (बार)
 	Loop (Trace Path)	लूप (पथ ट्रेस करें)
 	Lottie animation	Lottie एनिमेशन
@@ -1040,7 +1040,7 @@
 	Minimax	Minimax
 	Minimum Area (pixels)	न्यूनतम क्षेत्र (पिक्सेल)
 	Minutes	मिनट
-	Mirror	Mirror
+	Mirror	मिरर
 	Mirror on Computer Monitor	कंप्यूटर मॉनिटर पर मिरर करें
 	MIT OR Apache-2.0 • Fonts: Inter, JetBrains Mono (OFL)	MIT OR Apache-2.0 • फ़ॉन्ट: Inter, JetBrains Mono (OFL)
 	Mode	मोड
@@ -1214,7 +1214,7 @@
 	Orient Along Path	पथ के अनुदिश अभिविन्यस्त करें
 	Orient Towards Camera	कैमरे की ओर अभिविन्यस्त करें
 	Orient Towards Point of Interest	रुचि बिंदु की ओर अभिविन्यस्त करें
-	Orientation	Orientation
+	Orientation	अभिविन्यास
 	Orientation...	अभिविन्यास...
 	Original color: click to go back to it	मूल रंग: उस पर वापस जाने के लिए क्लिक करें
 	Original Duration:	मूल अवधि:
@@ -1647,7 +1647,7 @@
 	Small Screen	छोटी स्क्रीन
 	Smart Blur	स्मार्ट ब्लर
 	Smear	स्मीयर
-	Smooth	Smooth
+	Smooth	स्मूद
 	Smoother	स्मूदर
 	Smoothing	स्मूथिंग
 	Snap (key drags snap to the current time and other keys)	स्नैप (कुंजी खींचना वर्तमान समय और अन्य कुंजियों से स्नैप होता है)
@@ -1715,7 +1715,7 @@
 	Still Duration (seconds)	स्थिर अवधि (सेकंड)
 	Still Footage	स्थिर फ़ुटेज
 	Still...	स्थिर...
-	Stop	Stop
+	Stop	रोकें
 	Stop Tracking	ट्रैकिंग रोकें
 	Stop {} at {}°	{}° पर स्टॉप {}
 	Stored in: {}	यहाँ संग्रहीत: {}
@@ -1785,7 +1785,7 @@
 	Third	तीसरा
 	This change will create a new solid for this layer.	यह परिवर्तन इस लेयर के लिए एक नया सॉलिड बनाएगा।
 	This ScriptUI panel has closed	यह ScriptUI पैनल बंद हो गया है
-	Threshold	Threshold
+	Threshold	सीमा
 	Threshold (%)	सीमा (%)
 	Tile Grid	टाइल ग्रिड
 	Time	समय
